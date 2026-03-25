@@ -1,0 +1,45 @@
+name: AmigaFileProviderApp
+options:
+  minimumXcodeGenVersion: 2.38.0
+packages:
+  PFSCorePackage:
+    path: ..
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.limi.AmigaFileProvider
+    SWIFT_VERSION: 5.9
+targets:
+  PFSHostApp:
+    type: application
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: PFSHostApp
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.limi.AmigaFileProvider
+        CODE_SIGN_ENTITLEMENTS: App/Config/PFSHostApp.entitlements
+        INFOPLIST_FILE: App/Config/PFSHostApp-Info.plist
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - package: PFSCorePackage
+        product: PFSCore
+      - target: PFSFileProviderExtension
+        embed: true
+  PFSFileProviderExtension:
+    type: app-extension
+    platform: macOS
+    deploymentTarget: "13.0"
+    sources:
+      - path: PFSFileProviderExtension
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.limi.AmigaFileProvider.Extension
+        CODE_SIGN_ENTITLEMENTS: App/Config/PFSFileProviderExtension.entitlements
+        INFOPLIST_FILE: App/Config/PFSFileProviderExtension-Info.plist
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - package: PFSCorePackage
+        product: PFSCore

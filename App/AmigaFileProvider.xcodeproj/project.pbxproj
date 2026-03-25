@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* PFSHostApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000101 /* PFSHostApp.swift */; };
+		A10000000000000000000002 /* PFSAppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000111 /* PFSAppConfiguration.swift */; };
+		A10000000000000000000003 /* PFSBookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000112 /* PFSBookmarkStore.swift */; };
+		A10000000000000000000004 /* PFSFileProviderSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000113 /* PFSFileProviderSnapshot.swift */; };
+		A10000000000000000000005 /* PFSFileProviderReplicatedExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000121 /* PFSFileProviderReplicatedExtension.swift */; };
+		A10000000000000000000006 /* PFSFileProviderEnumerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000122 /* PFSFileProviderEnumerator.swift */; };
+		A10000000000000000000007 /* PFSFileProviderItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000123 /* PFSFileProviderItem.swift */; };
+		A10000000000000000000008 /* PFSAppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000111 /* PFSAppConfiguration.swift */; };
+		A10000000000000000000009 /* PFSBookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000112 /* PFSBookmarkStore.swift */; };
+		A1000000000000000000000A /* PFSFileProviderSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000113 /* PFSFileProviderSnapshot.swift */; };
+		A1000000000000000000000B /* PFSCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000301 /* PFSCore */; };
+		A1000000000000000000000C /* PFSCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000302 /* PFSCore */; };
+		A1000000000000000000000D /* PFSFileProviderExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A10000000000000000000202 /* PFSFileProviderExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000000000000000000401 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000000000000000000000D /* PFSFileProviderExtension.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000101 /* PFSHostApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSHostApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000111 /* PFSAppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSAppConfiguration.swift; sourceTree = "<group>"; };
+		A10000000000000000000112 /* PFSBookmarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSBookmarkStore.swift; sourceTree = "<group>"; };
+		A10000000000000000000113 /* PFSFileProviderSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSFileProviderSnapshot.swift; sourceTree = "<group>"; };
+		A10000000000000000000121 /* PFSFileProviderReplicatedExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSFileProviderReplicatedExtension.swift; sourceTree = "<group>"; };
+		A10000000000000000000122 /* PFSFileProviderEnumerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSFileProviderEnumerator.swift; sourceTree = "<group>"; };
+		A10000000000000000000123 /* PFSFileProviderItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PFSFileProviderItem.swift; sourceTree = "<group>"; };
+		A10000000000000000000131 /* PFSHostApp-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "PFSHostApp-Info.plist"; sourceTree = "<group>"; };
+		A10000000000000000000132 /* PFSFileProviderExtension-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "PFSFileProviderExtension-Info.plist"; sourceTree = "<group>"; };
+		A10000000000000000000133 /* PFSHostApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PFSHostApp.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000134 /* PFSFileProviderExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PFSFileProviderExtension.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000141 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A10000000000000000000201 /* PFSHostApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PFSHostApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000202 /* PFSFileProviderExtension.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = PFSFileProviderExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000411 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000B /* PFSCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000412 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000C /* PFSCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000501 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000502 /* App */,
+				A10000000000000000000503 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000502 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000504 /* PFSHostApp */,
+				A10000000000000000000505 /* PFSFileProviderExtension */,
+				A10000000000000000000506 /* Shared */,
+				A10000000000000000000507 /* Config */,
+				A10000000000000000000141 /* README.md */,
+			);
+			path = "";
+			sourceTree = "<group>";
+		};
+		A10000000000000000000503 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000201 /* PFSHostApp.app */,
+				A10000000000000000000202 /* PFSFileProviderExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000504 /* PFSHostApp */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000101 /* PFSHostApp.swift */,
+			);
+			path = PFSHostApp;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000505 /* PFSFileProviderExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000121 /* PFSFileProviderReplicatedExtension.swift */,
+				A10000000000000000000122 /* PFSFileProviderEnumerator.swift */,
+				A10000000000000000000123 /* PFSFileProviderItem.swift */,
+			);
+			path = PFSFileProviderExtension;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000506 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000111 /* PFSAppConfiguration.swift */,
+				A10000000000000000000112 /* PFSBookmarkStore.swift */,
+				A10000000000000000000113 /* PFSFileProviderSnapshot.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000507 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000131 /* PFSHostApp-Info.plist */,
+				A10000000000000000000132 /* PFSFileProviderExtension-Info.plist */,
+				A10000000000000000000133 /* PFSHostApp.entitlements */,
+				A10000000000000000000134 /* PFSFileProviderExtension.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000601 /* PFSHostApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000701 /* Build configuration list for PBXNativeTarget "PFSHostApp" */;
+			buildPhases = (
+				A10000000000000000000421 /* Sources */,
+				A10000000000000000000411 /* Frameworks */,
+				A10000000000000000000401 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000000000000000000801 /* PBXTargetDependency */,
+			);
+			name = PFSHostApp;
+			packageProductDependencies = (
+				A10000000000000000000301 /* PFSCore */,
+			);
+			productName = PFSHostApp;
+			productReference = A10000000000000000000201 /* PFSHostApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000602 /* PFSFileProviderExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000702 /* Build configuration list for PBXNativeTarget "PFSFileProviderExtension" */;
+			buildPhases = (
+				A10000000000000000000422 /* Sources */,
+				A10000000000000000000412 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PFSFileProviderExtension;
+			packageProductDependencies = (
+				A10000000000000000000302 /* PFSCore */,
+			);
+			productName = PFSFileProviderExtension;
+			productReference = A10000000000000000000202 /* PFSFileProviderExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000901 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000601 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A10000000000000000000602 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000700 /* Build configuration list for PBXProject "AmigaFileProvider" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000501;
+			packageReferences = (
+				A10000000000000000000300 /* XCLocalSwiftPackageReference ".." */,
+			);
+			productRefGroup = A10000000000000000000503 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000601 /* PFSHostApp */,
+				A10000000000000000000602 /* PFSFileProviderExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000421 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* PFSHostApp.swift in Sources */,
+				A10000000000000000000002 /* PFSAppConfiguration.swift in Sources */,
+				A10000000000000000000003 /* PFSBookmarkStore.swift in Sources */,
+				A10000000000000000000004 /* PFSFileProviderSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000422 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000005 /* PFSFileProviderReplicatedExtension.swift in Sources */,
+				A10000000000000000000006 /* PFSFileProviderEnumerator.swift in Sources */,
+				A10000000000000000000007 /* PFSFileProviderItem.swift in Sources */,
+				A10000000000000000000008 /* PFSAppConfiguration.swift in Sources */,
+				A10000000000000000000009 /* PFSBookmarkStore.swift in Sources */,
+				A1000000000000000000000A /* PFSFileProviderSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000000000000000000801 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000000000000000000602 /* PFSFileProviderExtension */;
+			targetProxy = A10000000000000000000802 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000000000000000000802 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000000000000000000901 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000602;
+			remoteInfo = PFSFileProviderExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000A01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A10000000000000000000A02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A10000000000000000000A11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/PFSHostApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/PFSHostApp-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.limi.AmigaFileProvider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A10000000000000000000A12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/PFSHostApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/PFSHostApp-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.limi.AmigaFileProvider;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A10000000000000000000A21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/PFSFileProviderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/PFSFileProviderExtension-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.limi.AmigaFileProvider.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A10000000000000000000A22 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/PFSFileProviderExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/PFSFileProviderExtension-Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.limi.AmigaFileProvider.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000700 /* Build configuration list for PBXProject "AmigaFileProvider" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000A01 /* Debug */,
+				A10000000000000000000A02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000701 /* Build configuration list for PBXNativeTarget "PFSHostApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000A11 /* Debug */,
+				A10000000000000000000A12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000702 /* Build configuration list for PBXNativeTarget "PFSFileProviderExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000A21 /* Debug */,
+				A10000000000000000000A22 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000300 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "..";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000301 /* PFSCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000300 /* XCLocalSwiftPackageReference ".." */;
+			productName = PFSCore;
+		};
+		A10000000000000000000302 /* PFSCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000300 /* XCLocalSwiftPackageReference ".." */;
+			productName = PFSCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A10000000000000000000901 /* Project object */;
+}
